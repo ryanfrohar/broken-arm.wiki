@@ -17,11 +17,11 @@ Welcome to the Git-Hub Workflow wiki page! Please follow the workflow below.
 **Pushing changes to Development Branch**
 * Push changes early and often. 
 * Command: 
-  *git add [specific files you'd like to add]
-  *git rm [specific files you'd like to remove]
-  *git commit --m "Message to accompany the commit, explains changes"
-  *git push 
-    *push commit to branch
+  * git add [specific files you'd like to add]
+  * git rm [specific files you'd like to remove]
+  * git commit --m "Message to accompany the commit, explains changes"
+  * git push 
+    * push commit to branch
 
 
 
